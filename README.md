@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Nitin Kumar
 
-<!--
-**nitinrana28/nitinrana28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Senior Software Engineer | Qt & C++ Developer | Systems & Application Development**
 
-Here are some ideas to get you started:
+I’m a software engineer with **9+ years of experience** building high-performance desktop and embedded applications using **C++ and Qt**.  
+I enjoy working close to the system, optimizing performance, and building clean, maintainable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- 💼 9+ years in IT industry
+- 🧠 Strong in **C++, Qt, STL, OOP, Design Patterns**
+- 🖥️ Experienced with **Linux, Embedded Systems, Cross-compilation**
+- 🔧 Hands-on with **CMake, QMake, GCC, GDB**
+- 🤖 Currently exploring **AI models & system-level understanding**
+- 📚 Continuous learner & problem solver
+---
+## ⭐ Philosophy
+
+> “Simple code is better than clever code.”
+
+I believe in:
+- Clean architecture
+- Maintainable systems
+- Learning fundamentals deeply
+
+
